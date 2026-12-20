@@ -4,6 +4,8 @@ const TodoList = (props) => {
 
   const{
     tasks = [],
+    onDeleteTaskButtonClick,
+    onTaskCompleteChange,
   } = props
 
   const hasTask = true;
@@ -19,6 +21,8 @@ const TodoList = (props) => {
           className = 'todo__item'
           key = {tasks.id}
           {...tasks}
+          onDeleteTaskButtonClick={onDeleteTaskButtonClick}
+          onTaskCompleteChange={onTaskCompleteChange}
         />
       ))}
     </ul>
